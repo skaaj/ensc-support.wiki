@@ -11,5 +11,5 @@ Celui-ci est enrichi en fonction des demandes qui nous sont faites ([People](#Pe
 * Benjamin Denom
 * Clément Dourval
 
-### U R STILL THERE?
+### R U STILL THERE?
 * [ENSC](http://www.ensc.fr/)
