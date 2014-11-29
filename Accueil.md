@@ -9,4 +9,4 @@ Celui-ci est enrichi en fonction des demandes qui nous sont faites ([People](#LO
 * Clément Dourval
 
 ### U R STILL THERE?
-[ENSC](http://www.ensc.fr/)
+* [ENSC](http://www.ensc.fr/)
