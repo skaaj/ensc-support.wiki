@@ -30,6 +30,8 @@ class Program
 {
     static void Main(string[] args)
     {
+        // L'opérateur « = » prend la partie de droite et la met dans la partie de gauche
+        // En fait, il serait plus parlant de le schématiser comme ça : « <- »
         int a = 5; // a est un entier qui vaut 5
         double x = 2.5 + 3.7; // x est un double qui vaut 6.2
         float y = 3.1f; // y est un float qui vaut 3.1
