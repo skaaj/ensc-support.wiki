@@ -14,7 +14,7 @@ Voici l'ensemble des types primitifs que vous serez amener à rencontrer (les pl
 
 En plus de ces types, il en existe un autre qui est un peu plus particulier : le __string__. Celui-ci permet de stocker plusieurs lettres (ie. un mot, une phrase, un paragraphe etc.).
 
-Toutes variables ne servent pas à grand choses seule. On les manipule en utilisant des opérateurs :+1: 
+Toutes ces variables ne servent pas à grand choses seules. On les manipule en utilisant des opérateurs : 
 * Les __opérateurs logiques__ comme ==, !=, <, <=, >, >=, !, &&, ||
 * Les __opérateurs arithmétiques__ comme +, -, *, /, %, ++, --
 * Les opérateurs bit à bit comme ^, &, |, <<, >>
