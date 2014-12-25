@@ -57,4 +57,4 @@ class Program
 }
 ```
 
-Il existe deux grandes familles de types qui sont les types valeurs et les types références. Cette notion est expliqué dans la page (fonctions)[]
+Il existe deux grandes familles de types qui sont les types valeurs et les types références. Cette notion est expliqué dans la page (fonctions)[https://github.com/skaaj/ensc-support/wiki/Fonctions].
