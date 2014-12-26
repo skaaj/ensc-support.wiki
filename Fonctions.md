@@ -39,9 +39,9 @@ static void ChangerEntier(int a)
 static void ChangerTableau(int[] tab)
 {
     for (int i = 0; i < tab.Length - 1; i++)
-        tab[i] = 0;
+        tab[i] = 0; // ne met que des 0...
 
-    tab[tab.Length - 1] = 7;
+    tab[tab.Length - 1] = 7; // ...et un 7 sur la dernière case
 }
 
 static void AfficherTableau(int[] tab)
