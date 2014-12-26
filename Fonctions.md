@@ -56,28 +56,28 @@ static void AfficherTableau(int[] tab)
 Imaginons que dans l'exemple précédent nous souhaitions que notre méthode ``ChangerEntier`` répercute sa modification dans le main. Un entier étant un type valeur il est par défaut passé par copie. Mais il est possible de spécifier explicitement que l'on souhaite le faire passer par référence en ajoutant le mot clé ``ref``. L'exemple ci-dessous illustre ces propos.
 
 ```C#
-        static void Main(string[] args)
-        {
-            string texte = "Bonjour";
+static void Main(string[] args)
+{
+    string texte = "Bonjour";
             
-            Console.WriteLine(texte); // Affiche "Bonjour"
-            ChangerTexte(texte);
-            Console.WriteLine(texte); // Affiche "Bonjour"
-            ChangerTexte(ref texte);
-            Console.WriteLine(texte); // Affiche "Aurevoir"
+    Console.WriteLine(texte); // Affiche "Bonjour"
+    ChangerTexte(texte);
+    Console.WriteLine(texte); // Affiche "Bonjour"
+    ChangerTexte(ref texte);
+    Console.WriteLine(texte); // Affiche "Aurevoir"
 
-            Console.ReadLine();
-        }
+    Console.ReadLine();
+}
 
-        static void ChangerTexte(string texte)
-        {
-            texte = "Aurevoir";
-        }
+static void ChangerTexte(string texte)
+{
+    texte = "Aurevoir";
+}
 
-        static void ChangerTexte(ref string texte)
-        {
-            texte = "Aurevoir";
-        }
+static void ChangerTexte(ref string texte)
+{
+    texte = "Aurevoir";
+}
 ```
 
 Il existe également le mot clé ``out``. La différence avec ``ref`` est qu'il n'est plus nécessaire d'assigner notre variable au préalable (opérateur « = »). Ajouter le mot clé dit au compilateur que « je m'engage à assigner cette variable avant la fin de la fonction ».  
