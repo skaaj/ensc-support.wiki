@@ -7,8 +7,8 @@ N'hésitez donc pas à nous contacter, tout le monde y gagne.
 
 ### Cours
 * [Variables](https://github.com/skaaj/ensc-support/wiki/Variables)
-* [Flux de contrôle](https://github.com/skaaj/ensc-support/wiki/Flux-de-contr%C3%B4le)
 * [Fonctions](https://github.com/skaaj/ensc-support/wiki/Fonctions)
+* [Structures](https://github.com/skaaj/ensc-support/wiki/Structures)
 
 ### Exemples
 * [Tableau dynamique](https://github.com/skaaj/ensc-support/tree/master/DynamicArray)
