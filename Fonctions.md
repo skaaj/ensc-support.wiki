@@ -7,7 +7,7 @@ Les variables de types valeurs sont passés par copie à une fonction. C'est à 
 3. Supprimer cette nouvelle variable lorsqu'elle termine (accolade fermante « } »).  
 
 Une variable de type référence quant à elle est passée par ... référence. On communique à la fonction qu'on appelle l'endroit où elle se trouve en mémoire. Son fonctionnement est donc :   
-1. Créer une nouvelle variable ayant la même référence que celle passée en paramètre (ie. dans l'exemple ci-dessous « tableau » et « tab » sont deux variables différentes mais elles __pointent__ vers le même endroit dans la mémoire vive).  
+1. Créer une nouvelle variable ayant la même référence que celle passée en paramètre (ie. dans l'exemple ci-dessous ``tableau`` et ``tab`` sont deux variables différentes mais elles __pointent__ vers le même endroit dans la mémoire vive).  
 2. Exécuter son code sur cette variable (et donc l'autre étant donnée qu'elles partagent la même valeur en mémoire).  
 3. Supprimer cette nouvelle variable lorsqu'elle se termine (mais uniquement la variable, pas l'endroit en mémoire).  
 
@@ -53,6 +53,7 @@ static void AfficherTableau(int[] tab)
 }
 ```
 ### Passage par référence
+Imaginons que dans l'exemple précédent nous souhaitions que notre méthode ``ChangerEntier`` répercute sa modification dans le main. Un entier étant un type valeur il est par défaut passé par copie. Mais il est possible de spécifier explicitement que l'on souhaite le faire passer par référence en ajoutant le mot clé ``ref``. L'exemple ci-dessous illustre ces propos.
 
 ```C#
         static void Main(string[] args)
@@ -77,4 +78,25 @@ static void AfficherTableau(int[] tab)
         {
             texte = "Aurevoir";
         }
+```
+
+Il existe également le mot clé ``out``. La différence avec ``ref`` est qu'il n'est plus nécessaire d'assigner notre variable au préalable (opérateur « = »). Ajouter le mot clé dit au compilateur que « je m'engage à assigner cette variable avant la fin de la fonction ».  
+Voici un petit exemple :  
+```C#
+static void Main(string[] args)
+{
+    int variable; // on ne met pas de " = "
+    ChangerEntier(ref variable); // ne fonctionne pas
+    ChangerEntier(out variable); // fonctionne
+}
+
+static void ChangerEntier(ref int a)
+{
+    a = 7;
+}
+
+static void ChangerEntier(out int a)
+{
+    a = 7;
+}
 ```
