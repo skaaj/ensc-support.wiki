@@ -1,4 +1,4 @@
-## Informatique (ENSC) - Wiki
+## Informatique (ENSC) — Wiki
 
 ### Objectif / Fonctionnement
 Ce wiki a pour objectif d'apporter un support supplémentaire aux cours d'informatique dispensés à l'ENSC.  
