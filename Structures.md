@@ -1,6 +1,6 @@
 Que faut-il savoir sur les structures ?
 * Elles permettent d'encapsuler d'autres variables.
-* Elles sont de types valeurs (cf. [Fonctions](https://github.com/skaaj/ensc-support/wiki/Fonctions)
+* Elles sont de types valeurs (cf. [Fonctions](https://github.com/skaaj/ensc-support/wiki/Fonctions))
 
 Comment fonctionnent-elles ?
 
