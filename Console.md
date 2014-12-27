@@ -14,7 +14,8 @@ En résumé ses propriétés principales sont :
 * Sa visibilité (masqué ou non)
 
 ### Exemple
-Voici un exemple afin de voir tout ce que l'on vient d'évoquer est réalisable :
+Voici un exemple afin de voir tout ce que l'on vient d'évoquer est réalisable :  
+(La partie (7) est un bonus)
 ```C#
 static void Main(string[] args)
 {
@@ -83,5 +84,5 @@ static void Main(string[] args)
     Console.ReadLine();
 }
 ```
-Ce donne a pour résultat :
+Ce code a pour résultat :
 ![Résultat](http://www.denom.fr/ensc/console_example.PNG)
