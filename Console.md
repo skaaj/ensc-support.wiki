@@ -1,4 +1,6 @@
 ### La console
+La console n'est pas vouée à rester en noir et blanc. En fait, elle peut même être utilisée pour faire des jeu en 2D ([comme ceux-ci](http://www.textmodegames.com/download)).
+
 La fenêtre a plusieurs propriétés modifiables :
 * Un titre
 * Une taille visible (taille de la fenêtre)
@@ -14,7 +16,7 @@ En résumé ses propriétés principales sont :
 * Sa visibilité (masqué ou non)
 
 ### Exemple
-Voici un exemple afin de voir tout ce que l'on vient d'évoquer est réalisable :  
+Voici un exemple afin de voir comment tout ce que l'on vient d'évoquer est réalisable :  
 (La partie (7) est un bonus)
 ```C#
 static void Main(string[] args)
