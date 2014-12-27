@@ -12,6 +12,7 @@ N'hésitez donc pas à nous contacter, tout le monde y gagne.
 * [Variables](https://github.com/skaaj/ensc-support/wiki/Variables)
 * [Fonctions](https://github.com/skaaj/ensc-support/wiki/Fonctions)
 * [Structures](https://github.com/skaaj/ensc-support/wiki/Structures)
+* [Console](https://github.com/skaaj/ensc-support/wiki/Console)
 
 ### Exemples
 * [Tableau dynamique](https://github.com/skaaj/ensc-support/tree/master/DynamicArray)
