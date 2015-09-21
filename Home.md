@@ -4,23 +4,23 @@
 Ce wiki a pour objectif d'apporter un support supplémentaire aux cours d'informatique dispensés à l'ENSC.  
 
 ### Sommaire
-#### Variables
+#### 1. Variables
 * [Différents types]()
 * [Opérations arithmétiques]()
 
-#### Conditions
+#### 2. Conditions
 * [Catégorisation]()
 * [Switch]()
 
-#### Boucles
+#### 3. Boucles
 * [For ou While ?]()
 * [Dessiner une croix]()
 * [Les tableaux]()
 
-#### Fonctions
+#### 4. Fonctions
 * [Fonctions mathématiques]()
 * [Procédures ou fonction ?]()
-* [Les différents types de passage de paramétres]()
+* [Les différents types de passage de paramètres]()
 
-#### Structures
+#### 5. Structures
 * [Création d'un personnage]()
